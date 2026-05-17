@@ -1,0 +1,7 @@
+gradio
+ultralytics
+opencv-python
+imageio
+imageio-ffmpeg
+numpy
+twilio
